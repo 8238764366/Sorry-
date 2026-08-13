@@ -1,0 +1,263 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Mera Baccha 🥺❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff416c,#ff758c,#ffc3d5);
+}
+
+.card{
+    width:92%;
+    max-width:430px;
+    max-height:90vh;
+    overflow-y:auto;
+    padding:28px 22px;
+    text-align:center;
+    background:rgba(255,255,255,.96);
+    border-radius:30px;
+    box-shadow:0 20px 60px rgba(0,0,0,.28);
+    position:relative;
+    z-index:5;
+    animation:pop 1s ease;
+}
+
+.heart{
+    font-size:72px;
+    animation:beat 1s infinite;
+}
+
+h1{
+    color:#ff1744;
+    font-size:40px;
+    margin:8px 0;
+}
+
+h2{
+    color:#444;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.message{
+    color:#555;
+    font-size:18px;
+    line-height:1.75;
+}
+
+.sorry{
+    color:#ff1744;
+    font-size:20px;
+    font-weight:bold;
+    line-height:1.9;
+}
+
+.promise{
+    margin-top:18px;
+    padding:15px;
+    border-radius:20px;
+    background:#fff0f4;
+    color:#e91e63;
+    font-size:18px;
+    font-weight:bold;
+    line-height:1.8;
+}
+
+button{
+    margin-top:22px;
+    border:none;
+    padding:15px 28px;
+    border-radius:50px;
+    font-size:18px;
+    font-weight:bold;
+    color:white;
+    background:linear-gradient(45deg,#ff1744,#ff4b2b);
+    box-shadow:0 8px 20px rgba(255,23,68,.35);
+}
+
+#hidden{
+    display:none;
+    margin-top:22px;
+    color:#ff1744;
+    font-size:21px;
+    font-weight:bold;
+    line-height:1.8;
+    animation:fade .8s ease;
+}
+
+.float{
+    position:absolute;
+    bottom:-50px;
+    animation:up linear forwards;
+    z-index:1;
+}
+
+@keyframes beat{
+    0%,100%{transform:scale(1)}
+    50%{transform:scale(1.2)}
+}
+
+@keyframes pop{
+    from{
+        opacity:0;
+        transform:scale(.5);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes up{
+    0%{
+        transform:translateY(0) rotate(0);
+        opacity:0;
+    }
+    20%{opacity:1}
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="heart">🥺❤️</div>
+
+<h1>I'm Really Sorry</h1>
+
+<h2>Sorry Mera Baccha 🥺❤️</h2>
+
+<div class="message">
+
+<div class="sorry">
+
+Sorry mera baccha 🥺❤️<br>
+Sorry sorry sorry... 😔❤️<br>
+Mujhse bhul ho gayi 🥺<br>
+Please mujhe maaf kar do ❤️<br><br>
+
+Mera bilkul intention nahi tha tumhe hurt karne ka 😔<br>
+Lekin phir bhi mujhse galti ho gayi... 🥺<br>
+Aur mujhe uss baat ka bahut regret hai ❤️<br><br>
+
+Sorry mera baccha 🥺<br>
+Sach mein dil se sorry ❤️<br>
+Please mujhse naraz mat raho 😔<br><br>
+
+Ab kabhi aisa nahi hoga, PAKKA 🤞❤️<br>
+Ab kabhi aisa nahi bolunga, PAKKA 🤞🥺<br>
+Ab kabhi tumhe hurt nahi karunga, PAKKA ❤️<br>
+Ab kabhi tumhe sad nahi karunga, PAKKA 🥺❤️<br>
+Ab apni galti repeat nahi karunga, PAKKA 🤞💗
+
+</div>
+
+<div class="promise">
+
+❤️ MERA PAKKA PROMISE ❤️<br><br>
+
+Ab kabhi aisa nahi hoga 🥺<br>
+Ab kabhi aisa nahi bolunga ❤️<br>
+Ab tumhe hurt nahi karunga 💕<br>
+Tumhari feelings ka hamesha dhyan rakhunga 🫶🏻 ab kabhi nhi rulav tere ko tanuu pakka yrr ab kabhi mri vajah se hurt nhi hone dav yrr sorry tanuu 🥺🥺 <br><br>
+
+Bas ek baar mujhe maaf kar de tanuuu mera baccha 🥺❤️
+
+</div>
+
+<br>
+
+Tum mere liye bahut important ho ❤️<br>
+Main tumhe khona nahi chahta 🥺<br>
+Please wapas smile kar do 😊❤️
+
+</div>
+
+<button onclick="forgive()">
+    Please Mujhe Maaf Kar Do 🥺❤️
+</button>
+
+<div id="hidden">
+
+🥹❤️ Thank You Mera Baccha ❤️🥹<br><br>
+
+I Promise 🤞<br>
+Ab Kabhi Aisa Nahi Hoga ❤️<br>
+Ab Kabhi Aisa Nahi Bolunga 🥺<br>
+PAKKA PROMISE 🤞💗<br><br>
+
+Sorry Sorry Sorry... 🥺❤️<br>
+I Love You So Much ❤️🫶
+
+</div>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.innerHTML=[
+        "❤️","💕","💖","💗","💓","🥺","💞","💘"
+    ][Math.floor(Math.random()*8)];
+
+    heart.className="float";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(18+Math.random()*28)+"px";
+    heart.style.animationDuration=(3+Math.random()*4)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },7000);
+}
+
+function forgive(){
+
+    document.getElementById("hidden").style.display="block";
+
+    for(let i=0;i<50;i++){
+        setTimeout(createHeart,i*70);
+    }
+}
+
+setInterval(createHeart,700);
+
+</script>
+
+</body>
+</html>
